@@ -1,0 +1,8 @@
+
+replicaCount: 2
+image:
+  repository: YOUR_DOCKER_USERNAME/springboot-azure-cicd
+  tag: latest
+service:
+  type: NodePort
+  port: 80
